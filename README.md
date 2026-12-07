@@ -3,7 +3,7 @@
 **[Download the PDF](Hanji-Xu-Resume.pdf)** · Portfolio: [design.hanjixu.com](https://design.hanjixu.com) · hxu01@risd.edu
 
 Industrial designer and engineer. MID candidate at RISD (May 2027); B.A. Cognitive Science, UC Berkeley. Mechanisms, materials and objects that
-report their own condition. Two patents; work shown most recently in *reharvest repair* (Providence Public Library, Oct–Dec 2026).
+report their own condition. Two patents; recent work in *Reharvest Repair* (Providence Public Library), *Under the Sea* (RISD MID Biennial), UIST 2026 and TEI 2027.
 
 ## About this repository
 `resume.tex` is the LaTeX source, the same file compiled on Overleaf. It uses the `tagging` package: one source holds several
