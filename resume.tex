@@ -121,7 +121,7 @@
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       #1 & \textit{ #2} \\
-    \end{tabular*}\vspace{-6pt} %changing line width between items
+    \end{tabular*}\vspace*{-6pt} %changing line width between items
 }
 
 %Resume Subheading List
@@ -130,8 +130,8 @@
 
 %Resume Item List
 \newcommand{\resumeItemListStart}{
-\vspace{0pt} %project title and content spacing
-\begin{itemize}}
+\vspace*{0pt} %project title and content spacing
+\begin{itemize}[beginpenalty=10000]} % no page break between heading and first bullet
 \newcommand{\resumeItemListEnd}{
 % \vspace{-6pt}
 \end{itemize}\vspace{3pt}} % change linewidth between last line of previous project and first line of new project
@@ -445,6 +445,15 @@
 \vspace{-2pt}
 \section{Projects}
 \resumeSubHeadingListStart
+    \tagged{design,engineering}{
+        \resumeProjectHeading
+           {\titleItem{PepperOne, One-Handed Pepper Grinder} $|$ \emph{Mechanism team of 3 in an 8-person project}}{Oct - Dec 2026}
+        \resumeItemListStart
+            \resumeItem{Designed a grinder squeezed in one hand, for cooks with an arm injury, limb loss, or the other hand busy or greasy.}
+            \resumeItem{Devised an original mechanism in a team of 3: a squeeze pedal geared directly to a burr wheel with custom teeth.}
+            \resumeItem{Gave it a distinct housing, a 2 in cylinder the pedal closes into, within the 2 x 3 x 6 in brief (2.0 x 2.6 x 5.9 in).}
+        \resumeItemListEnd
+    }
     \tagged{social}{
         \resumeProjectHeading
            {\titleItem{Cyan Project} $|$ \emph{A free summer camp for underprivileged students in Jiangxi, China}}{July 2015 - July 2023}
@@ -481,10 +490,10 @@
         \resumeProjectHeading
            {\titleItem{Publication, UIST Adjunct '26} \emph{ $|$ Tele-Bio: Leaving and Receiving Physiological Traces Through a Public Telephone.}}{Nov 2026}
     }
-    \tagged{design}{
-        \resumeProjectHeading
-           {\titleItem{Accepted to demo at UIST 2026 Student Innovation Contest} \emph{ $|$ Built a telephone that senses bio signals.}}{Nov 2026}
-    }
+%     \tagged{design}{
+%         \resumeProjectHeading
+%            {\titleItem{Accepted to demo at UIST 2026 Student Innovation Contest} \emph{ $|$ Built a telephone that senses bio signals.}}{Nov 2026}
+%     }
     \tagged{design}{
         \resumeProjectHeading
            {\titleItem{Under the Sea, 2026 MID Biennial Group Exhibition} \emph{ $|$ Showed B.S.B (Big Sad Blue) and Hand Shells, ceramics.}}{Nov - Dec 2026}
@@ -505,10 +514,10 @@
         \resumeProjectHeading
            {\titleItem{Design Patent CN 310257717 S} \emph{ $|$ Clock (ZL 2026 3 0301245.1), sole designer.}}{Oct 2026}
     }
-    \tagged{design,research}{
-        \resumeProjectHeading
-           {\titleItem{UIST 2026 Travel Scholarship} \emph{ $|$ ACM-funded travel award to present Tele-Bio in Detroit.}}{Sep 2026}
-    }
+%     \tagged{design,research}{
+%         \resumeProjectHeading
+%            {\titleItem{UIST 2026 Travel Scholarship} \emph{ $|$ ACM-funded travel award to present Tele-Bio in Detroit.}}{Sep 2026}
+%     }
     \tagged{design}{
         \resumeProjectHeading
            {\titleItem{Jingdezhen Taoxichuan Artist Residency} \emph{ $|$ 2 Month ceramic phenomenological art.}}{June 2026}
@@ -519,7 +528,7 @@
 %     }
     \tagged{design,social}{
         \resumeProjectHeading
-           {\titleItem{\$880 Grant} \emph{ $|$ RISD ID Health Fund sponsored development of 4 hobbyist fume hoods for respiratory health.}}{Mar 2026}
+           {\titleItem{RISD ID Health Fund Grant} \emph{ $|$ \$880 to develop 4 hobbyist fume hoods for respiratory health.}}{Mar 2026}
     }
 %     \tagged{design,social, environment}{
 %         \resumeProjectHeading
@@ -547,7 +556,7 @@
 %     }
     \tagged{design,management}{
         \resumeProjectHeading
-           {\titleItem{Top 30 Finalist} \emph{ $|$ Among 150 startups in the Berkeley Big Ideas Entrepreneurship Contest with ida.}}{Jan 2024}
+           {\titleItem{Berkeley Big Ideas Contest, Top 30 Finalist} \emph{ $|$ Among 150 startups in the entrepreneurship contest, with ida.}}{Jan 2024}
     }
     \tagged{social, environment}{
         \resumeProjectHeading
